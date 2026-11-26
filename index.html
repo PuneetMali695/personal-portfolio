@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Puneet Mali | Aspiring Web Developer</title>
+<meta name="description" content="Portfolio of Puneet Mali, a BCA student and aspiring web developer from Udaipur, Rajasthan, India. Projects built with HTML, CSS, and JavaScript.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#home" class="logo">PM</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home">
+  <div class="container hero">
+    <div class="reveal">
+      <span class="eyebrow">WEB DEVELOPMENT | DESIGN | LEARNING</span>
+      <h1>Hi, I’m Puneet Mali.</h1>
+      <p>A BCA student and aspiring web developer who enjoys building clean, responsive and useful websites. Welcome to my portfolio.</p>
+      <div class="actions">
+        <a href="resume.pdf" download="Puneet_Mali_Resume.pdf" class="btn btn-dark">View Resume →</a>
+        <a href="#contact" class="btn btn-light">Let’s Talk</a>
+      </div>
+    </div>
+    <div class="avatar-wrap reveal">
+      <img src="photo.jpeg" class="avatar" alt="Puneet Mali">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container reveal">
+    <h2>About Me</h2>
+    <div class="about-grid">
+      <div>
+        <p>I’m a Bachelor of Computer Applications (BCA) student from Udaipur. I started with HTML and CSS, then learned JavaScript to make my pages interactive.</p>
+        <p>I like building small, practical projects because they teach me how real apps are structured. I’m looking for a web development internship where I can learn from a team and grow into a full-stack developer.</p>
+      </div>
+      <div class="panel">
+        <ul class="facts">
+          <li><span>Name:</span> Puneet Mali</li>
+          <li><span>Education:</span> BCA (pursuing)</li>
+          <li><span>Location:</span> Udaipur, Rajasthan, India</li>
+          <li><span>Seeking:</span> Web dev internship</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container reveal">
+    <h2>Skills</h2>
+    <p class="subhead" style="margin-top:0">Technical</p>
+    <div class="chips">
+      <span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span>
+      <span class="chip">Responsive Design</span><span class="chip">Git &amp; GitHub</span>
+    </div>
+    <p class="subhead">Currently learning</p>
+    <div class="chips">
+      <span class="chip">React</span><span class="chip">Node.js</span><span class="chip">SQL</span>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <h2 class="reveal">Projects</h2>
+    <div class="projects">
+
+      <article class="card featured reveal">
+        <span class="badge">FEATURED PROJECT</span>
+        <h3>Expense Tracker</h3>
+        <p>A web app to track income and spending in rupees (₹), with charts that show where the money goes.</p>
+        <ul>
+          <li>Add income and expense transactions with categories</li>
+          <li>Live net balance, total income, total expenses and savings rate</li>
+          <li>Charts: spending by category and income vs expenses</li>
+          <li>History with filters, sorting and CSV export</li>
+        </ul>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        <div class="actions">
+          <a href="https://puneetmali695.github.io/expense-tracker/" target="_blank" rel="noopener" class="btn btn-dark btn-sm">Live Demo ↗</a>
+          <a href="https://github.com/puneetmali695/expense-tracker" target="_blank" rel="noopener" class="btn btn-light btn-sm">GitHub Code ↗</a>
+        </div>
+      </article>
+
+       <article class="card reveal">
+        <h3>Personal Portfolio</h3>
+        <p>This website: a single-page, responsive developer portfolio built from scratch with HTML, CSS and JavaScript.</p>
+        <ul>
+          <li>Light and dark theme toggle saved in the browser</li>
+          <li>Responsive layout with a mobile navigation menu</li>
+          <li>Scroll-reveal animations and downloadable PDF resume</li>
+          <li>Working contact form connected with Formspree</li>
+        </ul>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Formspree</span></div>
+        <div class="actions">
+          <a href="#home" class="btn btn-dark btn-sm">Live Demo ↗</a>
+          <a href="https://github.com/puneetmali695/YOUR-REPO-NAME" target="_blank" rel="noopener" class="btn btn-light btn-sm">GitHub Code ↗</a>
+        </div>
+      </article>
+
+      <article class="card reveal">
+        <h3>More Coming Soon</h3>
+        <p>I’m always building and learning. New projects will be added here as I finish them.</p>
+        <div class="tags"><span>Learning</span><span>Building</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container reveal">
+    <h2>Let’s Talk</h2>
+    <div class="contact-box">
+      <p style="color:var(--muted);margin-top:0">Have an internship opportunity or just want to say hello? Send me a message.</p>
+      <form id="contactForm" action="https://formspree.io/f/xzeroord" method="POST">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn btn-dark">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span>© <span id="year"></span> Puneet Mali. All rights reserved.</span>
+    <div class="socials">
+      <a href="https://github.com/puneetmali695" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0c2.2-1.5 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.7.8 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.4.8 1.100.8 2.200v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 23.500 12C23.500 5.700 18.300.5 12 .5z"/></svg></a>
+      <a href="https://www.linkedin.com/in/puneet-mali-1ab2443a0" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.800v1.600h.1c.5-1 1.800-2 3.800-2 4 0 4.800 2.600 4.800 6V21h-4v-5.200c0-1.300 0-2.900-1.800-2.900s-2 1.400-2 2.800V21h-4V9.500z"/></svg></a>
+      <a href="mailto:malipuneet6905@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2V5zm2 2v.5l8 5.500 8-5.500V7H4zm16 10V10.100l-8 5.500-8-5.500V17h16z"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
